@@ -1,0 +1,31 @@
+# Compiled Java files & build folders
+*.class
+*.jar
+dist/
+.dist/
+build/
+out/
+bin/
+
+# Compiled C / C++ binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Competitive Programming & Local Testing
+.cph/
+input.txt
+output.txt
+
+# Editor & OS junk files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
