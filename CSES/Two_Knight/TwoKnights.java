@@ -1,3 +1,4 @@
+package CSES.Two_Knight;
 // Problem: Two Knight
 // Link: https://cses.fi/problemset/task/1072/
 
